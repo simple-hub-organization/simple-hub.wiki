@@ -1,7 +1,36 @@
 # This file is under testing, use only the readme.md for now
 
-Welcome to the CyBear Jinni App wiki!
+## To get the project running
 
+### Attention
+
+* The app is not in the play store so you will need to upload it to your smartphone with a little knowledge about [Flutter](https://flutter.dev).
+
+
+### App preparations:
+
+We need to install the app to your smartphone.
+
+For now the app is not in the play store so install the [flutter project](https://github.com/CyBear-Jinni/CBJ_App/tree/dev/FlutterApp/cybear_jinni_flutter/cybear_jinni_flutter) to your phone manually.
+
+[Instructions for developers](#instructions-for-developers) part is needed in order to connect the application to the smart devices, if you do not intend to do so than you can just run the app without extra steps.
+
+
+
+
+### Connecting the smart device to the CyBear Jinni App:
+
+Find the smart device Wi-Fi IP, it will be something like 10.0.0.12 .
+
+Connect the phone to your home Wi-Fi.
+
+Now we need to link the smart device from inside the phone app.
+
+In the app go to: "Lamps" tab --> Press the cog in the top right corner --> Press the plus button --> Insert the smart device IP and press "Add" --> Change the device name and press the "Update" button --> Press the "Add devices".
+
+That's it.
+
+Now you can control your smart device from the CyBear Jinni App 😁.
 
 
 ## Instructions for developers
@@ -39,3 +68,14 @@ Welcome to the CyBear Jinni App wiki!
    `userEmail`, `userPassword`.
    
 Congratulations now deploy the app to your phone and you can connect to the smart devices with your own Cloud Firebase.
+
+## Architecture
+
+The code is based on DDD (Domain-Driven Design) principles, you can learn it from [here](https://www.youtube.com/watch?v=RMiN59x3uH0&list=PLB6lc7nQ1n4iS5p-IezFFgqP6YvAJy84U).
+
+**Architecture diagram:**
+
+<p align="center">
+<img src="https://resocoder.com/wp-content/uploads/2020/03/DDD-Flutter-Diagram-v3.svg" width="400">
+</p>
+
