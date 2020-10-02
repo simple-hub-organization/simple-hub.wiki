@@ -13,7 +13,7 @@ We need to install the app to your smartphone.
 
 For now the app is not in the play store so install the [flutter project](https://github.com/CyBear-Jinni/CBJ_App/tree/dev/FlutterApp/cybear_jinni_flutter/cybear_jinni_flutter) to your phone manually.
 
-[Instructions for developers](#instructions-for-developers) part is needed in order to connect the application to the smart devices, if you do not intend to do so than you can just run the app without extra steps.
+[Instructions for developers](#instructions-for-developers) part is needed in order to connect the application to the smart devices, if you use this code for your smart devices at home do it becuse we use Firebase test that **everyone has access to it**, if you do not do that just run the app without extra steps.
 
 
 
