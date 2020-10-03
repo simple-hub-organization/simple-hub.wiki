@@ -13,10 +13,6 @@ We need to install the app to your smartphone.
 
 For now the app is not in the play store so install the [flutter project](https://github.com/CyBear-Jinni/CBJ_App/tree/dev/FlutterApp/cybear_jinni_flutter/cybear_jinni_flutter) to your phone manually.
 
-[Instructions for developers](#instructions-for-developers) part is needed in order to connect the application to the smart devices, if you use this code for your smart devices at home do it becuse we use Firebase test that **everyone has access to it**, if you do not do that just run the app without extra steps.
-
-
-
 
 ### Connecting the smart device to the CyBear Jinni App:
 
@@ -35,7 +31,12 @@ Now you can control your smart device from the CyBear Jinni App 😁.
 
 ## Instructions for developers
 
+You do not need to do that if you are developer or tester.
+
+If you use this code for your smart devices at home **do this part** because we use Firebase test account that **everyone has access to it**, if you do not do that just run the app without extra steps.
+
 1. Insert your Firebase configuration into your flutter app.
+
 
    * Create a [firebase console project](https://console.firebase.google.com) for your smart home.
    
