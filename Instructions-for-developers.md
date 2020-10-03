@@ -1,3 +1,6 @@
+# Welcome to the CyBear Jinni App wiki!
+
+
 ## To get the project running
 
 ### Attention
