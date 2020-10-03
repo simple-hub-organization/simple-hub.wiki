@@ -1,5 +1,3 @@
-# This file is under testing, use only the readme.md for now
-
 ## To get the project running
 
 ### Attention
