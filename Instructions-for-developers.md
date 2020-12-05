@@ -12,7 +12,7 @@
 
 We need to install the app to your smartphone.
 
-For now the app is not in the play store so install the [flutter project](https://github.com/CyBear-Jinni/CBJ_App/tree/dev/FlutterApp/cybear_jinni_flutter/cybear_jinni_flutter) to your phone manually.
+For now the app is not in the play store so install the [flutter project](https://github.com/CyBear-Jinni/CBJ_App) to your phone manually.
 
 
 ### Connecting the smart device to the CyBear Jinni App:
@@ -51,7 +51,7 @@ If you use this code for your smart devices at home **do this part** because we 
    Project settings (It will take you to the General tab) --> Click "Add app" --> choose "Android" -->
    Fill all the details according you app --> Download google-services.json .
 
-   Move google-services.json into the flutter project to the [.../android/app/](https://github.com/CyBear-Jinni/Smart-Home/tree/master/FlutterApp/cybear_jinni_flutter/cybear_jinni_flutter/android/app) folder.
+   Move google-services.json into the flutter project to the [.../android/app/](https://github.com/CyBear-Jinni/CBJ_App/tree/master/android/app) folder.
 
 2. This part is only required if you are going to connect the application to the [CyBear Jinni smart devices](https://github.com/CyBear-Jinni/CBJ_Smart-Device.git), if not just skip this part. 
 
@@ -59,13 +59,13 @@ If you use this code for your smart devices at home **do this part** because we 
 
    `project_id`, `current_key`
    
-   into the file [constant_credentials.dart](https://github.com/CyBear-Jinni/Smart-Home/blob/master/FlutterApp/cybear_jinni_flutter/cybear_jinni_flutter/lib/core/constant_credentials.dart) to
+   into the file [constant_credentials.dart](https://github.com/CyBear-Jinni/CBJ_App/blob/master/lib/core/constant_credentials.dart) to
    
    `fireBaseProjectId`, `fireBaseApiKey`
    
    fields respectively.
       
-   In the [same file](https://github.com/CyBear-Jinni/Smart-Home/blob/master/FlutterApp/cybear_jinni_flutter/cybear_jinni_flutter/lib/core/constant_credentials.dart) insert the firebase account credentials (email and password) that we created earlier into the fields
+   In the [same file](https://github.com/CyBear-Jinni/CBJ_App/blob/master/lib/core/constant_credentials.dart) insert the firebase account credentials (email and password) that we created earlier into the fields
    
    `userEmail`, `userPassword`.
    
