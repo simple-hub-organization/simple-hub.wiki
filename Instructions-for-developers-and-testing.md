@@ -10,3 +10,4 @@ Run
 `flutter pub run build_runner build`
 
 and you can start coding.
+Don't forget to check the [Coding guidelines](https://github.com/CyBear-Jinni/CBJ_App/wiki/Coding-gidelines)
