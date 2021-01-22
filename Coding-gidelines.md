@@ -1,4 +1,8 @@
 
+# Coding syntax
+We are using lint to do all the syntax checking on the code, it will show wrong syntax as warnings. 
+All you need to do is to **not leave behind any warnings** on your code.
+
 
 ## Architecture
 
