@@ -7,7 +7,7 @@ Just run it as you would run flutter project on your phone.
 
 Run
 
-`flutter pub run build_runner watch --delete-conflicting-outputs`
+`flutter pub run build_runner watch --delete-conflicting-outputs --use-polling-watcher`
 
 If it does not work execute the following and than the command above again
 
