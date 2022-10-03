@@ -3,6 +3,8 @@
 
 Just run it as you would run flutter project on your phone.
 
+You can use [demo mode](https://github.com/CyBear-Jinni/cbj_app/wiki/How-to-open-app-in-demo-mode) instructions to test the app without setting up cbj Hub.
+
 # For developing the app
 
 Run
