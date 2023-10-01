@@ -9,7 +9,7 @@ You can use [demo mode](https://github.com/CyBear-Jinni/cbj_app/wiki/How-to-open
 
 Run
 
-`flutter pub run build_runner watch --delete-conflicting-outputs --use-polling-watcher`
+`dart run build_runner watch --delete-conflicting-outputs --use-polling-watcher`
 
 If it does not work execute the following and than the command above again
 
@@ -17,7 +17,7 @@ If it does not work execute the following and than the command above again
 `flutter clean`
 `flutter pub cache repair`
 `flutter pub get`
-`flutter pub run build_runner clean`
+`dart run build_runner clean`
 
 and you can start coding.
 Don't forget to check the [Coding guidelines](https://github.com/CyBear-Jinni/CBJ_App/wiki/Coding-guidelines).
